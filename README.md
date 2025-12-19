@@ -1,14 +1,11 @@
 
 # Flutter Task Kanban Implementation (Best Experienced on a wider screen)
 
-
-
-
 ## A Kanban Board Task Flutter Implementation
 A task management system featuring a Kanban board where users can create, edit, comment on, and move tasks across columns such as “To Do,” “In Progress,” and “Done,” with a built-in timer to track time spent on each task and a history of completed tasks showing completion dates and time spent.
 
 ## Functionalities
-- **Cross-Platform Support:** Full functionality across Android, iOS, and Web platforms
+- **Cross-Platform Support:** Full functionality across Android, iOS, and Web platform
 
 
 #### Project Management:
@@ -70,10 +67,10 @@ A task management system featuring a Kanban board where users can create, edit, 
 
 OR
 #### Screenshots:
-- The screenshots are inside a folder called screenshots here on this [Repository](https://github.com/Atuoha/todoist_mock/tree/master/screenshots)
+- The screenshots are inside a folder called screenshots here on this [Repository](https://github.com/Atuoha/kanban-board-for-tasks/tree/main/screenshots)
 
 #### APK:
-- The apk is inside a folder called APK here on this [Repository](https://github.com/Atuoha/todoist_mock/tree/master/APK)
+- The apk is inside a folder called APK here on this [Repository](https://github.com/Atuoha/kanban-board-for-tasks/tree/main/APK)
 
 #### RUN LOCALLY:
 
